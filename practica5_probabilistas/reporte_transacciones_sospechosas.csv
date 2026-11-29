@@ -1,0 +1,4 @@
+﻿Fecha;Cliente;Monto;Hora;Frecuencia;Ubicacion;Probabilidad;Riesgo
+2026-11-28 22:54:39;Pedro Flores;15000;2;15;Extranjero;99.9559;ALTO
+2026-11-28 22:54:39;Lucia Cruz;8000;3;12;Otra ciudad;99.7738;ALTO
+2026-11-28 22:55:37;David Torresq;6000.0;12;6;Otra ciudad;69.0212;MEDIO
